@@ -1,12 +1,12 @@
-# Hi, I'm Pham Ngoc Thanh
+# Hi, I'm Pham Ngoc Thanh 👋
 
 I'm a Software Engineering student at Can Tho University of Technology, Vietnam.
 
 I enjoy exploring different technologies, solving problems, and building applications that turn ideas into practical solutions. I'm always open to learning new things and improving my skills through hands-on experience.
 
-<p align="center">
-  <img src="./banner.gif" width="85%" alt="Pixel Art Gaming Room">
-</p>
+<img src="https://64.media.tumblr.com/13d2c753eed929097cc13bbb1d3e482c/67441800327766fc-96/s1920x1080/fe67f6e7feaaf682aa84cd0280cbb4eed24e9dea.gif" alt="MAY YOU ENJOY IT" style="width:100%;">
+
+---
 
 ## 🎓 Academic Projects
 
@@ -21,6 +21,8 @@ A team project focused on product lifecycle tracking and verification using bloc
 An e-commerce website for computer hardware and accessories, featuring product browsing, PC configuration, shopping cart, order management, and delivery tracking.
 
 **Technologies:** PHP, MySQL, JavaScript, HTML, CSS.
+
+---
 
 ## 🛠️ Personal Projects
 
