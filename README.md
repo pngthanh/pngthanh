@@ -16,7 +16,7 @@ A team project for tracking product lifecycles using blockchain. Users can scan 
 
 **Technologies:** TypeScript, Next.js, NestJS, PostgreSQL, Prisma, Solidity, Hardhat, Monad Testnet.
 
-### [PTGear](https://github.com/pngthanh/PTGear) — Đồ án 1
+### [PTGear](https://github.com/pngthanh/PTGear) — Đồ án 2
 
 An e-commerce website for computer hardware and accessories, featuring a PC builder, shopping cart, order management, and delivery tracking.
 
